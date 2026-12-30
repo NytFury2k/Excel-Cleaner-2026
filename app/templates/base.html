@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excel Cleaner v2</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><header><a href="/dashboard"><strong>Excel Cleaner v2</strong></a>
+{% if user %}<span>{{ user.name }} ({{ user.role }}) · <a href="/logout">Log out</a>{% if user.role=='admin' %} · <a href="/admin">Admin</a>{% endif %}</span>{% endif %}</header>
+<main>{% with m=get_flashed_messages(with_categories=true) %}{% for c,msg in m %}<p class="flash {{c}}">{{msg}}</p>{% endfor %}{% endwith %}
+{% block content %}{% endblock %}</main></body></html>

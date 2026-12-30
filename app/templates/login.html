@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}
+<h1>Log in</h1><p>Multi-tenant Excel/CSV cleaning. The first account created on a fresh install becomes admin.</p>
+<form method="post"><label>Email <input name="email" type="email" required></label>
+<label>Password <input name="password" type="password" required></label>
+<button>Log in</button></form><p>No account? <a href="/register">Sign up</a></p>{% endblock %}

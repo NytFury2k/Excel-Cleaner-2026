@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% block content %}
+<h1>Clean a file</h1>
+<form action="/upload" method="post" enctype="multipart/form-data">
+<label>CSV or Excel file <input type="file" name="file" accept=".csv,.xlsx,.xls" required></label>
+<label>Dedup columns (comma-separated, e.g. <code>name,email</code>) <input name="dedup_columns" placeholder="name,email"></label>
+<button>Upload &amp; clean</button></form>
+<p>What it does: detects each column's type (email / phone / URL / date / numeric / text), validates every cell, drops invalid rows, fuzzy-deduplicates keeping the most complete record, and returns a cleaned CSV plus an error report.</p>
+<h2>Job history</h2>
+{% if jobs %}<table><tr><th>ID</th><th>File</th><th>Status</th><th>Created</th><th></th></tr>
+{% for j in jobs %}<tr><td>{{j.id}}</td><td>{{j.filename}}</td><td>{{j.status}}</td><td>{{j.created_at}}</td><td><a href="/jobs/{{j.id}}">View</a></td></tr>{% endfor %}</table>
+{% else %}<p>No jobs yet. Upload the sample file in <code>sample_data/messy_customers.csv</code> to try it.</p>{% endif %}
+{% endblock %}

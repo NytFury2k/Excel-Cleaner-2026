@@ -1,0 +1,9 @@
+name,email,phone,website,signup_date,age
+Asha Sharma,asha@example.com,+91 98765 43210,https://asha.example.com,2026-01-05,29
+Asha Sharma ,ASHA@EXAMPLE.COM,9876543210,https://asha.example.com,2026-01-05,29
+Rahul Verma,rahul-at-example.com,123,not-a-url,05/02/2026,thirty
+Priya Nair,priya@example.com,+91 91234 56789,https://priya.example.com,2026-02-11,34
+Kiran Rao,,+91 99887 76655,https://kiran.example.com,2026-03-01,41
+Meera Iyer,meera@example.com,+91 90000 11111,https://meera.example.com,2026-03-15,27
+Meera Iyer,meera@example.com,+91 9000011111,https://meera.example.com,2026-03-15,
+Arjun Patel,arjun@example.com, +91 98123 45678 ,https://arjun.example.com,2026-04-02,31

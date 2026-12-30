@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% block content %}
+<h1>Job {{job.id}} — {{job.filename}}</h1>
+<p>Status: <strong>{{job.status}}</strong></p>
+{% if stats %}<ul>
+<li>Rows in: {{stats.rows_in}}</li><li>Rows out: {{stats.rows_out}}</li>
+<li>Removed (invalid): {{stats.rows_removed_invalid}}</li><li>Removed (duplicates): {{stats.rows_removed_duplicates}}</li>
+<li>Errors: {{stats.errors}}</li></ul>
+<p>Detected column types: {{stats.column_types}}</p>{% endif %}
+{% if job.error_message %}<p class="flash error">{{job.error_message}}</p>{% endif %}
+{% if job.status=='completed' %}<p><a href="/jobs/{{job.id}}/download">Download cleaned CSV</a></p>{% endif %}
+{% if errors %}<h2>Error report ({{errors|length}})</h2>
+<table><tr><th>Row</th><th>Column</th><th>Value</th><th>Error</th></tr>
+{% for e in errors %}<tr><td>{{e.row}}</td><td>{{e.column}}</td><td>{{e.value}}</td><td>{{e.error}}</td></tr>{% endfor %}</table>{% endif %}
+<p><a href="/dashboard">Back to dashboard</a></p>{% endblock %}

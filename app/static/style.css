@@ -1,0 +1,7 @@
+body{font-family:system-ui,sans-serif;max-width:900px;margin:0 auto;padding:0 16px;color:#1a1a2e;background:#fff}
+header{display:flex;justify-content:space-between;padding:16px 0;border-bottom:2px solid #1f3a5f}
+a{color:#1f3a5f}h1,h2{color:#1f3a5f}
+label{display:block;margin:12px 0}input,select{padding:8px;width:100%;max-width:420px;box-sizing:border-box}
+button{padding:10px 18px;background:#1f3a5f;color:#fff;border:0;cursor:pointer}
+table{border-collapse:collapse;width:100%;margin:12px 0}td,th{border:1px solid #ccc;padding:6px 8px;text-align:left;font-size:14px}
+.flash{padding:10px;background:#eef}.flash.error{background:#fde8e8}
